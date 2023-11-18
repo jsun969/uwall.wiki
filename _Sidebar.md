@@ -10,12 +10,12 @@
 
 **🏗️ 部署 (任选一种)**
 
-- [Docker 部署](https://github.com/jsun969/uwall/wiki/Docker-Deploy)
-- [直接部署](https://github.com/jsun969/uwall/wiki/Direct-Deploy)
+- [Docker 部署](https://github.com/jsun969/uwall/wiki/Docker-部署)
+- [直接部署](https://github.com/jsun969/uwall/wiki/直接部署)
 
-[**🌐 绑定域名**](https://github.com/jsun969/uwall/wiki/Bind-Domain)
+[**🌐 绑定域名**](https://github.com/jsun969/uwall/wiki/绑定域名)
 
-[**🕹️ 使用**](https://github.com/jsun969/uwall/wiki/Usage)
+[**🕹️ 使用**](https://github.com/jsun969/uwall/wiki/使用)
 
 ---
 
