@@ -15,6 +15,8 @@
 
 [**🌐 绑定域名**](https://github.com/jsun969/uwall/wiki/绑定域名)
 
+[**🛡️ 防护**](https://github.com/jsun969/uwall/wiki/防护)
+
 [**🕹️ 使用**](https://github.com/jsun969/uwall/wiki/使用)
 
 ---
